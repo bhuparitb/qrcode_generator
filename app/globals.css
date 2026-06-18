@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", "Noto Sans Thai", sans-serif;
+  background:
+    radial-gradient(circle at 0% 0%, #fde68a 0%, transparent 45%),
+    radial-gradient(circle at 100% 0%, #fbcfe8 0%, transparent 45%),
+    radial-gradient(circle at 100% 100%, #a5f3fc 0%, transparent 45%),
+    radial-gradient(circle at 0% 100%, #c4b5fd 0%, transparent 45%),
+    linear-gradient(135deg, #fef3c7, #fce7f3, #e0e7ff, #cffafe);
+  background-attachment: fixed;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease;
+}
+
+html.dark body {
+  background:
+    radial-gradient(circle at 0% 0%, #4c1d95 0%, transparent 45%),
+    radial-gradient(circle at 100% 0%, #831843 0%, transparent 45%),
+    radial-gradient(circle at 100% 100%, #155e75 0%, transparent 45%),
+    radial-gradient(circle at 0% 100%, #1e1b4b 0%, transparent 45%),
+    linear-gradient(135deg, #0f172a, #1e1b4b, #111827, #0c0a09);
+  background-attachment: fixed;
+}
+
+/* SVG preview should scale to container */
+.qr-preview svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
